@@ -2,19 +2,19 @@ Sybil is a free, simple and fast append only column store DB written in Go with 
 
 ## Guide
 
-* [[Installation | wiki/Guide/Install]]
-* [[Importing Data | wiki/Guide/Usage]]
-* [[Querying | wiki/Guide/Queries]]
-* [[Novelties & Bad Decisions | wiki/Guide/Quirks]]
-* [[Advanced Queries | wiki/Guide-Advanced]] (experimental)
+* [[Installation | Guide/Install]]
+* [[Importing Data | Guide/Usage]]
+* [[Querying | Guide/Queries]]
+* [[Novelties & Bad Decisions | Guide/Quirks]]
+* [[Advanced Queries | Guide/Advanced]] (experimental)
 
 ## Implementation
 
-* [[Ingestion | wiki/Impl/Ingestion]]
-* [[Digestion | wiki/Impl/Digestion]]
-* [[Histograms | wiki/Impl/Histograms]]
-* [[Aggregation Engine | wiki/Impl/Queries]]
-* [[Sessionization Engine | wiki/Impl/Sessions]]
-* [[Performance|wiki/Impl/Performance]]
+* [[Ingestion | Impl/Ingestion]]
+* [[Digestion | Impl/Digestion]]
+* [[Histograms | Impl/Histograms]]
+* [[Aggregation Engine | Impl/Queries]]
+* [[Sessionization Engine | Impl/Sessions]]
+* [[Performance|Impl/Performance]]
 
 
