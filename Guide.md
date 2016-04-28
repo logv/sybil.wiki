@@ -54,6 +54,18 @@ examine the db file structure
     # look at disk space usage
     du -ch db/
     
-### Queries
-### Advanced Queries (experimental)
-### Novelties and Quirks
+### Some Example Queries
+
+
+You can use -json flag to have sybil print the output in JSON. By default, sybil is pretty verbose on STDERR. Redirect stderr to quiet sybil down and just see the results
+
+    ./bin/sybil query -tables
+
+    ./bin/sybil query -table perf.pagestats -info
+
+    ./bin/sybil query -table perf.pagestats -print
+
+    ./bin/sybil query -table perf.pagestats -group string_route -int integer_t_async -print
+
+    ./bin/sybil query -table perf.pagestats -group string_route -int integer_t_async,integer_t_main -op hist -print
+
