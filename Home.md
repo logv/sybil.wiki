@@ -3,7 +3,7 @@ Sybil is a free, simple and fast append only column store DB written in Go with 
 
 [[Guide | Guide]] (for end users)
 
-[[Examples|Examples]] (Example Datasets & Use Cases)
+[[Examples|Examples]] (Example Queries & Use Cases)
 
 
 [[Nuts & Bolts | Implementation]] (for contributors)
