@@ -2,6 +2,9 @@
 example queries that sybil can run
 ==================================
 
+page visits & page load times
+------------------------------
+
 Let's say we had a dataset that represents client page loads and has the
 fields: session\_id, page, browser, country and load time. with sybil, you could
 run all the following queries:
@@ -18,8 +21,9 @@ More advanced queries that sybil supports (aka sessionization queries) are:
 * how long do visitors stay and how long does their session last
 * how many events occur during a typical session
 
-example use cases
-=================
+
+other possibilities
+====================
 
 Sybil is not limited to only page load datasets - it's useful for modeling and
 understanding any scenario that involves multi-dimensional data , for example:
