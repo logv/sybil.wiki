@@ -2,6 +2,12 @@
 
 Sybil's performance can be broken into 3 parts: perf of the record ingestion, perf of record collation and querying performance. Sybil is fastest at query performance, but is not slow at ingestion, by any means. Below is an example schema and timings. 
 
+## TL;DR
+
+* comfortably ingest 500K events per hour with 10 fields per event
+* comfortably runs digestion once every 30 seconds to minute
+* comfortably run queries on tables of  10 - 30 million data points in seconds
+
 ## Example Uptime Data
 
 ### Schema
