@@ -17,9 +17,9 @@ Sybil's performance can be broken into 3 parts: perf of the record ingestion, pe
 
 ### Row Ingestion
 
-To ingest 10,000 records of the above schema (generating and writing 10 records at a time with a pause of 10ms between batches) takes approximately 90 seconds on an SSD and has my laptop's 4 CPU's at about 10 - 20% load. That translates to a comfortable ingest rate of 400K per hour events on commodity hardware. 
+To ingest 10,000 records of the above schema (generating and writing 10 records at a time with a pause of 10ms between batches) takes approximately 60 seconds on an SSD and has my laptop's 4 CPU's at about 10 - 20% load. That translates to a comfortable ingest rate of 600K events per hour on commodity hardware. 
 
-If 400K events seems like a small amount, consider that each event has about 10 fields (I left some unlisted above, because they don't have semantic meaning). 
+If 600K events seems like a small amount, consider that each event has about 10 fields (I left some unlisted above, because they don't have semantic meaning). 
 
 ### Row Digestion
 
