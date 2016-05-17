@@ -1,5 +1,3 @@
-# Contributing to sybil
-
 Interested in learning [[how sybil works|Implementation]] or making sybil better?
 
 ## Ways to contribute
