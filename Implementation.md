@@ -49,7 +49,7 @@ Part of sybil's core is about using Histograms instead of Avgs or other lossy ro
 
 ### Performance
 
-TBD
+[[See the performance page|Performance]]
 
 ### Sessionization Engine
 
