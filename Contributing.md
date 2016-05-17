@@ -11,4 +11,5 @@ You can contribute by [reporting bugs and opening issues](https://github.com/log
 * stand-alone ARIMA / Bayesian time series alerting server
 * compression for high cardinality strings on disk
 * add terminal printable time series info for time rollups
-* better histogram approximation methods
+* better histogram approximation methods, like WARP or [trapezoidal estimation](https://metamarkets.com/2013/histograms/)
+* add datetime column type (that can be read in as either integers or string based) and datetime ops like HOUR, DAY, MONTH
