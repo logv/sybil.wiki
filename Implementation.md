@@ -2,7 +2,7 @@
 
 Sybil ingests data and creates records via a command line API and Stdin. 
 
-New records are stored as rows on disk until a threshold is hit or a manual digestion is initiated, at which point all records in the row store are collated into column form. Whenever sybil ingest is run, a new row store file will be created (regardless of how many records are being written)
+New records are stored as rows on disk until a manual digestion is initiated, at which point all records in the row store are collated into column form. Whenever sybil ingest is run, a new row store file will be created (regardless of how many records are being written)
 
 In Row and Column form, string values are actually stored as int32 values and a separate StringTable is kept alongside each file.
 
