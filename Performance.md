@@ -25,7 +25,7 @@ The above operations can be all be done simultaneously while keeping the machine
 
 ### Machine Specs
 
-these numbers come from an [intel i7-4500u](https://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+i7-4500U+%40+1.80GHz) with 8GB RAM and modestly performing SSD
+these numbers come from an [intel, i7-4500u](http://ark.intel.com/products/75460/Intel-Core-i7-4500U-Processor-4M-Cache-up-to-3_00-GHz) - a dual core laptop CPU, ([benchmark data](https://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+i7-4500U+%40+1.80GHz)) with 8GB RAM and modestly performing SSD
 
 
 ### Row Ingestion
