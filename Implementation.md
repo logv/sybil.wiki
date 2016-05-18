@@ -10,7 +10,7 @@ NOTE: All data is stored using the encoding/gob module.
 
 ### Digestion
 
-When `sybil digest` is invoked, all the row store records that have been previously created for a table are loaded off disk and packed into in Column form. In column form, records are stored in large blocks of column values (up to 65K records per block). Depending on the column type and the cardinality of the column, the column can be stored as a bucketed value set (for low cardinality values) or as an array of values (for high cardinality columns: e.g. time column). When stored in bucket form, the record IDs are delta encoded. When stored in array form, the values themselves are delta encoded.
+When `sybil digest` is invoked, all the row store records that have been previously created for a table are loaded off disk and packed into Column form. In column form, records are stored in large blocks of column values (up to 65K records per block). Depending on the column type and the cardinality of the column, the column can be stored as a bucketed value set (for low cardinality values) or as an array of values (for high cardinality columns: e.g. time column). When stored in bucket form, the record IDs are delta encoded. When stored in array form, the values themselves are delta encoded.
 
 As an example, the table 'foo' might have the layout:
 
@@ -21,6 +21,7 @@ As an example, the table 'foo' might have the layout:
           str_col_1.db
           int_col_2.db
           int_col_3.db
+          set_col_4.db
           info.db
         block0000002/ 
         block0000003/
@@ -33,12 +34,13 @@ As an example, the table 'foo' might have the layout:
 Using Go's lightweight threads and a map-reduce style execution, sybil loads blocks off disk and aggregates them in parallel, while keeping memory under control. Typical query execution looks like:
 
     for block in blocks:
-      * test the block extrema against filters to see if it can be skipped
+      * load block info.db off disk
+      * test the block extrema (from info.db) against filters to see block can be skipped
       * allocate records and load pertinent columns off disk using the LoadSpec
       * assemble columns into record form inside the block
       * filter the records in the block
       * group and aggregate the records into per block results
-      * remove the block from the table's allocated block list (letting itself be freed at the next GC)
+      * remove the block from the table's allocated block list (allowing the block to be collected at the next GC)
 
     combine and rollup block results into master result
     print results
