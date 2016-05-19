@@ -4,6 +4,11 @@ Sybil's performance can be broken into 3 parts: perf of the record ingestion, pe
 
 ## Example: Uptime Data
 
+### Machine Specs
+
+these numbers come from an [intel, i7-4500u](http://ark.intel.com/products/75460/Intel-Core-i7-4500U-Processor-4M-Cache-up-to-3_00-GHz) - a dual core laptop CPU, ([benchmark data](https://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+i7-4500U+%40+1.80GHz)) with 8GB RAM and modestly performing SSD. 
+
+
 ### Schema
 
 * time: high cardinality int 
@@ -22,10 +27,6 @@ Sybil's performance can be broken into 3 parts: perf of the record ingestion, pe
 * comfortably run queries on 5 - 10 million datapoints in under a second
 
 The above operations can be all be done simultaneously while keeping the machine under 10 - 20% load
-
-### Machine Specs
-
-these numbers come from an [intel, i7-4500u](http://ark.intel.com/products/75460/Intel-Core-i7-4500U-Processor-4M-Cache-up-to-3_00-GHz) - a dual core laptop CPU, ([benchmark data](https://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+i7-4500U+%40+1.80GHz)) with 8GB RAM and modestly performing SSD
 
 
 ### Row Ingestion
