@@ -22,18 +22,31 @@ these numbers come from an [intel, i7-4500u](http://ark.intel.com/products/75460
 
 ### Summary
 
+Batched writing makes a difference! 
+
+#### 10 records per batch
+
 * comfortably ingest 500K events per hour with 10 fields per event
-* comfortably runs digestion once every 30 seconds
+* comfortably runs digestion once every 10 seconds
 * comfortably run queries on 5 - 10 million datapoints in under a second
 
 The above operations can be all be done simultaneously while keeping the machine under 10 - 20% load
 
+#### with 1,000 records per batch
+
+* comfortably ingest 5K records per second.
+* digest every 10 seconds 
+* comfortably run queries on 5 - 10 million datapoints in under a second
+
+The above operations can be all be done simultaneously while keeping the machine under 10 - 20% load. Adjusting ingestion to 10K records per second will bump machine load to 30 - 40%
 
 ### Row Ingestion
 
 To ingest 10,000 records of the above schema (generating and writing 10 records at a time with a pause of 10ms between batches) takes approximately 60 seconds on an SSD and has my laptop's 4 CPU's at about 10 - 20% load. That translates to a comfortable ingest rate of 600K events per hour on commodity hardware. 
 
 If 600K events seems like a small amount, consider that each event has about 10 fields (I left some unlisted above, because they don't have semantic meaning). 
+
+Writing 1,000 records per batch (with spaces of 10ms between writes) takes 100 seconds to ingest 1 million datapoints, translating to 10K records per second (and machine load of 30 - 40%). 
 
 ### Row Digestion
 
