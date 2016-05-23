@@ -6,7 +6,7 @@ Sybil's performance can be broken into 3 parts: perf of the record ingestion, pe
 
 ### Machine Specs
 
-these numbers come from an [intel, i7-4500u](http://ark.intel.com/products/75460/Intel-Core-i7-4500U-Processor-4M-Cache-up-to-3_00-GHz) - a dual core laptop CPU, ([benchmark data](https://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+i7-4500U+%40+1.80GHz)) with 8GB RAM and modestly performing SSD. 
+these numbers come from an [intel, i7-4500u](http://ark.intel.com/products/75460/Intel-Core-i7-4500U-Processor-4M-Cache-up-to-3_00-GHz) - a dual core hyperthreaded (imitating 4 CPUs) laptop CPU, ([benchmark data](https://www.cpubenchmark.net/cpu.php?cpu=Intel+Core+i7-4500U+%40+1.80GHz)) with 8GB RAM and modestly performing SSD. 
 
 
 ### Schema
@@ -30,11 +30,11 @@ Batched writing makes a difference!
 * comfortably runs digestion once every 10 seconds
 * comfortably run queries on 5 - 10 million datapoints in under a second
 
-The above operations can be all be done simultaneously while keeping the machine under 10 - 20% load
+The above operations can be all be done simultaneously while keeping the machine under 10% load
 
 #### with 1,000 records per batch
 
-* comfortably ingest 5K records per second.
+* comfortably ingest 5K records per second, for total of 15+M per hour
 * digest every 10 seconds 
 * comfortably run queries on 5 - 10 million datapoints in under a second
 
