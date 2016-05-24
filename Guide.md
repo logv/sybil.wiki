@@ -11,7 +11,7 @@
     mkdir $GOPATH
     
     # install sybil
-    go get github.com/logV/sybil
+    go get github.com/logv/sybil
 
 ### Data Format
 
