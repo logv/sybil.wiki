@@ -36,9 +36,9 @@ Sybil doesn't require that table schemas be defined beforehand, but it does pref
 
 ### Importing Data
 
-the sybil binary is split into multiple subcommands. To import data, use the 'import' command and supply JSON samples on stdin, one per line this will create a new dir, 'db/my_first_table'
+the sybil binary is split into multiple subcommands. To import data, use the 'ingest' command and supply JSON samples on stdin, one per line this will create a new dir, 'db/my_first_table'
 
-    sybil import -table my_first_table < json_samples.json
+    sybil ingest -table my_first_table < json_samples.json
 
 import from a mongo DB
 
