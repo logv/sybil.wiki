@@ -14,13 +14,6 @@ run all the following queries:
 * show the distribution (and percentiles) of page load times grouped by country
 * show how many unique visitors are visiting my site per hour, day, week, etc
 
-More advanced queries that sybil supports (aka sessionization queries) are:
-
-* what are the most common paths visitors take when visiting my site
-* how do visitors arrive at a page and what were the last pages they visited before that?
-* how long do visitors stay and how long does their session last
-* how many events occur during a typical session
-
 
 other possibilities
 ====================
