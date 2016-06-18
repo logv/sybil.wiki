@@ -10,3 +10,5 @@ Sybil is a free and libre append only columnar DB written in Go with an emphasis
 [[Contributing | Contributing]] (for future contributors)
 
 [[Performance | Performance]] (numbers and guidelines)
+
+[[Experimental Queries | AdvancedQueries]] (for the brave)
