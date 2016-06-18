@@ -1,8 +1,29 @@
 # Performance
 
-Sybil's performance can be broken into 3 parts: perf of the record ingestion, perf of record collation and querying performance. Sybil is fastest at query performance, but is not slow at ingestion, by any means. Below is an example schema and timings. 
+## Highlights
 
-## Example: Uptime Data
+On a laptop:
+
+* Ingestion Rate: safe for up to 5K samples per second; batching is the safest way to ingest
+* Digestion rate: depending on ingestion rate, should be run often enough that the ingest log doesn't get backed up. (once every 10 - 30 seconds is good)
+* Query rate: good for queries on 10 million datapoints
+
+On a server:
+
+* Ingestion rate: safe for up to 10K samples per second, again go with batching
+* Digestion rate: same as above
+* Query rate: each core is good for 2mm per second
+
+On a raspberry pi:
+
+* Ingestion rate: good for 100 - 300 samples per second
+* Digestion rate: every 5 - 30 seconds
+* Query rate: TBD
+
+
+## Explanations and scenario outlines
+
+Sybil's performance can be broken into 3 parts: perf of the record ingestion, perf of record collation and querying performance. Sybil is fastest at query performance, but is not slow at ingestion, by any means. Below is an example schema and timings. 
 
 ### Machine Specs
 
