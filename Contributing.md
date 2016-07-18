@@ -11,10 +11,15 @@ Below are some self-contained / stand-alone features that would improve sybil. I
 * add snappy (or other in memory) string compression for string columns
 * turn ingestion log into b-tree based append log that's robust & faster
 * improve storage for high cardinality strings on disk
-* add terminal printable time series info for time rollups
+* add go-charts (or other) image output for time series queries
 * better histogram approximation methods, like WARP (a fast KDE method) or [trapezoidal estimation](https://metamarkets.com/2013/histograms/)
-* add process memory limits and fine grained memory controls
 * add datetime column type (that can be read in as either integers or string based) and datetime ops like HOUR, DAY, MONTH that are fast to calculate
-* add re-usable memory slabs for loading blocks off disk, so when one block is no longer in use it can be used again without a re-alloc
 * add ability to write query specs in JSON instead of using CLI args
 * stand-alone ARIMA / Bayesian time series alerting server
+* add process memory limits and fine grained memory controls
+
+
+### Finished
+
+* ~~add re-usable memory slabs for loading blocks off disk, so when one block is no longer in use it can be used again without a re-alloc~~
+
