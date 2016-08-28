@@ -22,4 +22,6 @@ Below are some self-contained / stand-alone features that would improve sybil. I
 ### Finished
 
 * ~~add re-usable memory slabs for loading blocks off disk, so when one block is no longer in use it can be used again without a re-alloc~~
+* ~~add standalone weco alerting server ~~
+
 
