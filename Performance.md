@@ -20,7 +20,6 @@ On a raspberry pi:
 * Digestion rate: every 5 - 30 seconds
 * Query rate: TBD
 
-
 ## Explanations and scenario outlines
 
 Sybil's performance can be broken into 3 parts: perf of the record ingestion, perf of record collation and querying performance. Sybil is fastest at query performance, but is not slow at ingestion, by any means. Below is an example schema and timings. 
@@ -40,6 +39,19 @@ these numbers come from an [intel, i7-4500u](http://ark.intel.com/products/75460
 * status code: low cardinality string
 * groups: low cardinality strings inside a set column
 * host_index: low cardinality int
+
+
+### Commands to run ingestion test
+
+in one shell, run a loop that collates data every 15 - 30 seconds
+
+    bash scripts/steady_digest.sh 
+
+in the other shell, run a loop that generates samples and sends them into sybil
+
+    # generate 1000 samples per batch and ingest them
+    bash scripts/steady_ingest.sh 1000
+
 
 ### Summary
 
