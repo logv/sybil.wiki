@@ -15,11 +15,22 @@ run all the following queries:
 * show how many unique visitors are visiting my site per hour, day, week, etc
 
 
+browser history
+---------------
+
+We can also log every website that our browser visits into sybil, to get a more detailed and searchable browser history. By importing data out of [chrome](https://github.com/logv/browstats), we can learn things like:
+
+* how many sites do we visit per day
+* what is our frequency and usage of a particular site (by visits or time spent)
+* how long do we spend in our browser per day 
+* what are our most visited websites? 
+
+
 other possibilities
 ====================
 
-Sybil is not limited to only page load datasets - it's useful for modeling and
+Sybil is not limited to only web datasets - it's useful for modeling and
 understanding any scenario that involves multi-dimensional data , for example:
 advertising impressions and funnels, content popularity, ops monitoring, site
-performance, bug tracking, and more . As long as your data can be modeled as
-events in time, it's possible to store and analyze through sybil
+performance, bug tracking, IOT, hardware sensors and more . As long as your data can be modeled 
+as events in time, it's possible to store and analyze through sybil
