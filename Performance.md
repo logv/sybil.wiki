@@ -43,11 +43,8 @@ these numbers come from an [intel, i7-4500u](http://ark.intel.com/products/75460
 
 ### Commands to run ingestion test
 
-in one shell, run a loop that collates data every 15 - 30 seconds
 
-    bash scripts/steady_digest.sh 
-
-in the other shell, run a loop that generates samples and sends them into sybil
+in multiple shells, run a loop that generates samples and sends them into sybil
 
     # generate 1000 samples per batch and ingest them
     bash scripts/steady_ingest.sh 1000
