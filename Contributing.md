@@ -17,6 +17,7 @@ Below are some self-contained / stand-alone features that would improve sybil. I
 * add ability to write query specs in JSON instead of using CLI args
 * stand-alone ARIMA / Bayesian time series alerting server
 * add process memory limits and fine grained memory controls
+* add late materialization to column unpacking (if it is fast enough)
 
 
 ### Finished
