@@ -4,6 +4,7 @@ To optimize sybil, we should setup a baseline of where we are now. My computer s
 
 Using uptime  data to gauge sybil's perf, we have samples that look like `host|status|timestamp`. 
 
+* Import 1mm uptime records: 37 - 40seconds
 * Baseline: allocate 15mm records: 0.574s 
 * load and query unzipped time as a histogram: 1.2s
 * load and query unzipped time as a nested histogram: 1.3s
