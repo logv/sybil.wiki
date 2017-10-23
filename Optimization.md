@@ -12,3 +12,10 @@ Using uptime  data to gauge sybil's perf, we have samples that look like `host|s
 * load and query unzipped time as a nested histogram: 1.3s
 * load and query zipped time as a histogram: 1.7s 
 * load and query zipped time as a nested histogram: 1.9s 
+
+
+### Future optimization opportunities
+
+* late materialization
+* flat / flex buffers for serialization
+* early filtering of columns
