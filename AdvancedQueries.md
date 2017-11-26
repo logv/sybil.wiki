@@ -1,3 +1,13 @@
+## Current Status
+
+Sybil is focused on the very specific queries related full table scans, **the other experimental queries have been phased out**. If you want a DB for session analysis, try out http://traildb.io/ 
+
+
+
+
+
+## OLD INFO
+
 sybil has several experimental queries being explored and developed. sybil (as a DB) aims to provide actionable information alongside the traditional queries that DBs support. 
 
 some example queries that are in development and testing: 
