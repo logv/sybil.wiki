@@ -8,7 +8,7 @@ You can contribute by [reporting bugs and opening issues](https://github.com/log
 
 Below are some self-contained / stand-alone features that would improve sybil. If any seem interesting, pick them up  and make a pull request. if you need any help or direction, open an issue and I'd be glad to talk about them
 
-* add late materialization to queries
+* add late materialization (or early filtering) to queries
 * add snappy (or other in memory) string compression for string columns
 * turn ingestion log into b-tree based append log that's robust & faster
 * improve storage for high cardinality strings on disk
@@ -18,7 +18,6 @@ Below are some self-contained / stand-alone features that would improve sybil. I
 * add ability to write query specs in JSON instead of using CLI args
 * stand-alone ARIMA / Bayesian time series alerting server
 * add process memory limits and fine grained memory controls
-* add late materialization to column unpacking (if it is fast enough)
 
 
 ### Finished
