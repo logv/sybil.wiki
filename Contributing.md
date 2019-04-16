@@ -13,6 +13,8 @@ Below are some self-contained / stand-alone features that would improve sybil. I
 * turn ingestion log into b-tree based append log that's robust & faster
 * improve storage for high cardinality strings on disk
 * add go-charts (or other) image output for time series queries
+* add float column type
+* add microbenchmarks
 * better histogram approximation methods, like WARP (a fast KDE method) or [trapezoidal estimation](https://metamarkets.com/2013/histograms/) or HDR Histograms
 * add datetime column type (that can be read in as either integers or string based) and datetime ops like HOUR, DAY, MONTH that are fast to calculate
 * add ability to write query specs in JSON instead of using CLI args
